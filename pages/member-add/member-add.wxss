@@ -1,0 +1,22 @@
+/* 新增会员 */
+.form-group {
+  margin-bottom: 16px;
+}
+.form-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.form-label .required {
+  color: #EB5757;
+}
+.form-input {
+  background: white;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+.tags {
+  margin-top: 8px;
+}

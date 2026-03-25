@@ -1,0 +1,51 @@
+<!-- pages/marketing/marketing.wxml -->
+<view class="container">
+  <!-- AI营销助手 -->
+  <view class="section">
+    <view class="section-title">✨ AI营销助手</view>
+    <view class="section-desc">输入活动类型，AI帮你生成营销文案</view>
+    
+    <view class="template-grid">
+      <view class="template-item" bindtap="selectTemplate" data-type="newCustomer">🎉 新客优惠</view>
+      <view class="template-item" bindtap="selectTemplate" data-type="holiday">🎊 节日促销</view>
+      <view class="template-item" bindtap="selectTemplate" data-type="member">👑 会员日</view>
+      <view class="template-item" bindtap="selectTemplate" data-type="recall">💤 复购唤醒</view>
+      <view class="template-item" bindtap="selectTemplate" data-type="anniversary">🎂 周年庆</view>
+      <view class="template-item" bindtap="selectTemplate" data-type="custom">✏️ 自定义</view>
+    </view>
+    
+    <button class="btn-primary btn-block" bindtap="generateAI">✨ 开始生成文案</button>
+  </view>
+
+  <!-- 我的营销活动 -->
+  <view class="section">
+    <view class="section-header">
+      <view class="section-title">📢 我的营销活动</view>
+    </view>
+    <view class="activity-list">
+      <view class="activity-item" wx:for="{{activities}}" wx:key="id" bindtap="editActivity" data-id="{{item.id}}">
+        <view class="activity-content">
+          <view class="activity-title">{{item.title}}</view>
+          <view class="activity-desc">已发放 {{item.sent}}张 | 已核销 {{item.used}}张</view>
+          <view class="activity-desc">有效期至 {{item.expireDate}}</view>
+        </view>
+        <view class="activity-edit">编辑</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 营销模板 -->
+  <view class="section">
+    <view class="section-header">
+      <view class="section-title">📝 营销模板</view>
+    </view>
+    <view class="template-grid">
+      <view class="template-item" bindtap="useTemplate" data-name="新客专享">新客专享</view>
+      <view class="template-item" bindtap="useTemplate" data-name="节日特惠">节日特惠</view>
+      <view class="template-item" bindtap="useTemplate" data-name="会员专属">会员专属</view>
+      <view class="template-item" bindtap="useTemplate" data-name="限时折扣">限时折扣</view>
+      <view class="template-item" bindtap="useTemplate" data-name="满减活动">满减活动</view>
+      <view class="template-item" bindtap="useTemplate" data-name="拼团优惠">拼团优惠</view>
+    </view>
+  </view>
+</view>

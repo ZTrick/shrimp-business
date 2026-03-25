@@ -1,0 +1,105 @@
+/* pages/marketing/marketing.wxss */
+.container {
+  background: #F8F9FA;
+  min-height: 100vh;
+  padding: 16px;
+  padding-bottom: 100px;
+}
+
+/* 区块 */
+.section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.section-desc {
+  font-size: 14px;
+  color: #666;
+  margin: 12px 0;
+}
+
+.section-header {
+  margin-bottom: 12px;
+}
+
+/* 模板网格 */
+.template-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.template-item {
+  background: white;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.template-item:active {
+  background: #FFF5F0;
+  border-color: #FF6B35;
+}
+
+/* 按钮 */
+.btn-primary {
+  background: #FF6B35;
+  color: white;
+  border-radius: 24px;
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* 活动列表 */
+.activity-list {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-content {
+  flex: 1;
+}
+
+.activity-title {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.activity-desc {
+  font-size: 12px;
+  color: #828282;
+  margin-top: 4px;
+}
+
+.activity-edit {
+  color: #2D9CDB;
+  font-size: 14px;
+}

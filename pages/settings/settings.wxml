@@ -1,0 +1,54 @@
+<!-- pages/settings/settings.wxml -->
+<view class="container">
+  <!-- 店铺信息 -->
+  <view class="shop-header">
+    <view class="shop-avatar">🏪</view>
+    <view class="shop-name">王记炒粉店</view>
+    <view class="shop-level">标准版会员</view>
+  </view>
+
+  <!-- 功能列表 -->
+  <view class="menu-list">
+    <view class="menu-item" bindtap="goToShopInfo">
+      <view class="menu-title">🏪 店铺信息</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToStaff">
+      <view class="menu-title">👤 员工管理</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToNotification">
+      <view class="menu-title">🔔 通知设置</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToMemberCard">
+      <view class="menu-title">💳 会员卡设置</view>
+      <view class="menu-arrow">›</view>
+    </view>
+  </view>
+
+  <!-- 升级提示 -->
+  <view class="upgrade-card">
+    <view class="upgrade-title">💎 升级专业版</view>
+    <view class="upgrade-desc">解锁 AI营销、经营诊断、员工管理等高级功能</view>
+    <button class="btn-primary btn-block" bindtap="upgrade">立即升级 ¥29.9/月</button>
+  </view>
+
+  <!-- 其他菜单 -->
+  <view class="menu-list">
+    <view class="menu-item" bindtap="goToFeedback">
+      <view class="menu-title">💬 意见反馈</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToContact">
+      <view class="menu-title">📞 联系客服</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToAbout">
+      <view class="menu-title">ℹ️ 关于我们</view>
+      <view class="menu-arrow">›</view>
+    </view>
+  </view>
+
+  <view class="version">虾店通 v1.0.0</view>
+</view>

@@ -1,0 +1,41 @@
+<!-- pages/member/member.wxml -->
+<view class="page">
+  <!-- 顶部导航 -->
+  <view class="header" style="padding-top: {{statusBarHeight + 12}}px;">
+    <view class="back" bindtap="goBack">←</view>
+    <view class="header-title">会员管理</view>
+    <view class="header-action" bindtap="goToAddMember">+ 新增</view>
+  </view>
+
+  <!-- 占位 -->
+  <view style="height: {{statusBarHeight + 56}}px;"></view>
+
+  <!-- 搜索 -->
+  <view class="search-bar">
+    <input class="search-input" placeholder="搜索会员（手机号/姓名）" bindinput="onSearch" />
+  </view>
+
+  <!-- 筛选Tab -->
+  <view class="filter-tabs">
+    <view class="filter-tab {{currentTab === 'all' ? 'active' : ''}}" bindtap="switchTab" data-tab="all">全部({{members.all}})</view>
+    <view class="filter-tab {{currentTab === 'new' ? 'active' : ''}}" bindtap="switchTab" data-tab="new">新客({{members.new}})</view>
+    <view class="filter-tab {{currentTab === 'old' ? 'active' : ''}}" bindtap="switchTab" data-tab="old">老客({{members.old}})</view>
+    <view class="filter-tab {{currentTab === 'dormant' ? 'active' : ''}}" bindtap="switchTab" data-tab="dormant">沉睡({{members.dormant}})</view>
+  </view>
+
+  <!-- 会员列表 -->
+  <view class="member-list">
+    <view class="card-item" wx:for="{{memberList}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}">
+      <view class="card-avatar">{{item.icon}}</view>
+      <view class="card-content">
+        <view class="card-title">
+          {{item.name}}
+          <text class="tag tag-{{item.tagType}}">{{item.tag}}</text>
+        </view>
+        <view class="card-desc">📱 {{item.phone}}</view>
+        <view class="card-desc">💰 累计消费 ¥{{item.totalSpent}} | 📅 最近 {{item.lastVisit}}</view>
+        <view class="card-desc">🏷️ {{item.tags}}</view>
+      </view>
+    </view>
+  </view>
+</view>

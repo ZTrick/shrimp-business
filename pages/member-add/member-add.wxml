@@ -1,0 +1,25 @@
+<!-- 新增会员 -->
+<view class="container">
+  <view class="form-group">
+    <view class="form-label">👤 姓名 <text class="required">*</text></view>
+    <input class="form-input" placeholder="请输入姓名" bindinput="onNameChange" value="{{form.name}}" />
+  </view>
+  <view class="form-group">
+    <view class="form-label">📱 手机号 <text class="required">*</text></view>
+    <input class="form-input" placeholder="请输入手机号" type="number" maxlength="11" bindinput="onPhoneChange" value="{{form.phone}}" />
+  </view>
+  <view class="form-group">
+    <view class="form-label">🏷️ 会员等级</view>
+    <picker bindchange="onLevelChange" value="{{levelIndex}}" range="{{levels}}">
+      <view class="picker">
+        {{levels[levelIndex]}}
+      </view>
+    </picker>
+  </view>
+  <view class="form-group">
+    <view class="form-label">📝 会员标签（选填）</view>
+    <view class="form-hint">如：爱吃辣、不吃葱、常打包、爱吃外卖等</view>
+    <input class="form-input" placeholder="请输入会员标签，多个标签用 | 分隔" bindinput="onTagsChange" value="{{form.tags}}" />
+  </view>
+  <button class="btn-primary btn-block" bindtap="save">保存会员</button>
+</view>

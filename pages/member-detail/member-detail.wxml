@@ -1,0 +1,33 @@
+<!-- 会员详情 -->
+<view class="container" wx:if="{{!loading && member}}">
+  <view class="member-header">
+    <view class="member-avatar">{{member.icon}}</view>
+    <view class="member-name">{{member.name}}</view>
+    <view class="member-level">👑 {{member.level}}会员</view>
+  </view>
+  <view class="member-stats">
+    <view class="stat-item">
+      <view class="stat-value">¥{{member.totalSpent}}</view>
+      <view class="stat-label">累计消费</view>
+    </view>
+    <view class="stat-item">
+      <view class="stat-value">{{member.visitCount || 0}}次</view>
+      <view class="stat-label">到店次数</view>
+    </view>
+    <view class="stat-item">
+      <view class="stat-value">{{member.lastVisit}}</view>
+      <view class="stat-label">最近到店</view>
+    </view>
+  </view>
+  <view class="card">
+    <view class="card-title">🏷️ 标签</view>
+    <view class="tags">
+      <text class="tag tag-{{member.tagType}}">{{member.tag}}</text>
+    </view>
+  </view>
+  <button class="btn-primary btn-block" bindtap="recordConsume">记录消费</button>
+</view>
+
+<view class="container" wx:else>
+  <view class="loading">加载中...</view>
+</view>

@@ -1,0 +1,88 @@
+<!-- pages/data/data.wxml -->
+<view class="container">
+  <!-- 时间筛选 -->
+  <view class="time-filter" bindtap="showDatePicker">
+    <text>📅 本周</text>
+    <text class="arrow">▼</text>
+  </view>
+
+  <!-- 营业额卡片 -->
+  <view class="revenue-card">
+    <view class="revenue-label">💰 本周营业额</view>
+    <view class="revenue-value">¥{{weekRevenue}}</view>
+    <view class="revenue-trend {{revenueTrend >= 0 ? 'up' : 'down'}}">
+      {{revenueTrend >= 0 ? '↑' : '↓'}} {{revenueTrend}}% 环比上周
+    </view>
+    <!-- 趋势图 -->
+    <view class="chart-placeholder">
+      <view class="chart-bars">
+        <view class="chart-bar" style="height: {{item.value / 20}}%;" 
+              wx:for="{{dailyRevenue}}" wx:key="day"></view>
+      </view>
+      <view class="chart-labels">
+        <text wx:for="{{dailyRevenue}}" wx:key="day">{{item.day}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 数据指标 -->
+  <view class="stats-row">
+    <view class="stat-card">
+      <view class="stat-label">👥 客流</view>
+      <view class="stat-value">{{customers}}人</view>
+      <view class="stat-trend {{customerTrend >= 0 ? 'up' : 'down'}}">
+        {{customerTrend >= 0 ? '↑' : '↓'}} {{customerTrend}}%
+      </view>
+    </view>
+    <view class="stat-card">
+      <view class="stat-label">💵 客单价</view>
+      <view class="stat-value">¥{{avgPrice}}</view>
+      <view class="stat-trend {{avgPriceTrend >= 0 ? 'up' : 'down'}}">
+        {{avgPriceTrend >= 0 ? '↑' : '↓'}} {{avgPriceTrend}}%
+      </view>
+    </view>
+  </view>
+
+  <view class="stats-row">
+    <view class="stat-card">
+      <view class="stat-label">🔄 复购率</view>
+      <view class="stat-value">{{repurchaseRate}}%</view>
+      <view class="stat-trend {{repurchaseTrend >= 0 ? 'up' : 'down'}}">
+        {{repurchaseTrend >= 0 ? '↑' : '↓'}} {{repurchaseTrend}}%
+      </view>
+    </view>
+    <view class="stat-card">
+      <view class="stat-label">😴 沉睡率</view>
+      <view class="stat-value">{{dormantRate}}%</view>
+      <view class="stat-trend {{dormantTrend <= 0 ? 'up' : 'down'}}">
+        {{dormantTrend <= 0 ? '↓' : '↑'}} {{dormantTrend}}%
+      </view>
+    </view>
+  </view>
+
+  <!-- 热销商品 -->
+  <view class="section">
+    <view class="section-title">🔥 热销商品 TOP5</view>
+    <view class="rank-list">
+      <view class="rank-item" wx:for="{{topProducts}}" wx:key="rank">
+        <view class="rank-num">{{item.rank}}</view>
+        <view class="rank-name">{{item.name}}</view>
+        <view class="rank-value">{{item.sales}}份 · ¥{{item.amount}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 客流高峰 -->
+  <view class="section">
+    <view class="section-title">⏰ 客流高峰时段</view>
+    <view class="peak-list">
+      <view class="peak-item" wx:for="{{peakHours}}" wx:key="label">
+        <view class="peak-label">{{item.label}}</view>
+        <view class="peak-bar">
+          <view class="peak-fill" style="width: {{item.percent}}%;"></view>
+        </view>
+        <view class="peak-percent">{{item.percent}}%</view>
+      </view>
+    </view>
+  </view>
+</view>

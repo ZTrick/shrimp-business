@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/member/member",
+    "pages/member-detail/member-detail",
+    "pages/member-add/member-add",
+    "pages/marketing/marketing",
+    "pages/data/data",
+    "pages/settings/settings"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#FF6B35",
+    "navigationBarTitleText": "虾店通",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#828282",
+    "selectedColor": "#FF6B35",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "assets/icons/home.png",
+        "selectedIconPath": "assets/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/member/member",
+        "text": "会员",
+        "iconPath": "assets/icons/member.png",
+        "selectedIconPath": "assets/icons/member-active.png"
+      },
+      {
+        "pagePath": "pages/marketing/marketing",
+        "text": "营销",
+        "iconPath": "assets/icons/marketing.png",
+        "selectedIconPath": "assets/icons/marketing-active.png"
+      },
+      {
+        "pagePath": "pages/data/data",
+        "text": "数据",
+        "iconPath": "assets/icons/data.png",
+        "selectedIconPath": "assets/icons/data-active.png"
+      },
+      {
+        "pagePath": "pages/settings/settings",
+        "text": "我的",
+        "iconPath": "assets/icons/settings.png",
+        "selectedIconPath": "assets/icons/settings-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

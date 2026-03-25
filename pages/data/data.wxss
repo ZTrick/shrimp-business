@@ -1,0 +1,220 @@
+/* pages/data/data.wxss */
+.container {
+  background: #F8F9FA;
+  min-height: 100vh;
+  padding: 16px;
+  padding-bottom: 100px;
+}
+
+/* 时间筛选 */
+.time-filter {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 8px 0;
+  color: #666;
+  font-size: 12px;
+}
+
+.time-filter .arrow {
+  margin-left: 4px;
+  font-size: 10px;
+}
+
+/* 营业额卡片 */
+.revenue-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.revenue-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.revenue-value {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.revenue-trend {
+  font-size: 12px;
+}
+
+.revenue-trend.up {
+  color: #27AE60;
+}
+
+.revenue-trend.down {
+  color: #EB5757;
+}
+
+/* 图表占位 */
+.chart-placeholder {
+  margin-top: 16px;
+  background: #F8F9FA;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.chart-bars {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 80px;
+}
+
+.chart-bar {
+  width: 20px;
+  background: linear-gradient(to top, #FF6B35, #FF8F65);
+  border-radius: 4px;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 8px;
+  font-size: 10px;
+  color: #828282;
+}
+
+/* 数据指标 */
+.stats-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.stats-row .stat-card {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.stats-row .stat-label {
+  font-size: 12px;
+  color: #828282;
+  margin-bottom: 6px;
+}
+
+.stats-row .stat-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stats-row .stat-trend {
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.stats-row .stat-trend.up {
+  color: #27AE60;
+}
+
+.stats-row .stat-trend.down {
+  color: #EB5757;
+}
+
+/* 区块 */
+.section {
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+/* 排行榜 */
+.rank-list {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.rank-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.rank-item:last-child {
+  border-bottom: none;
+}
+
+.rank-num {
+  width: 24px;
+  height: 24px;
+  background: #FF6B35;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 12px;
+}
+
+.rank-name {
+  flex: 1;
+  font-size: 14px;
+}
+
+.rank-value {
+  font-size: 12px;
+  color: #828282;
+}
+
+/* 客流高峰 */
+.peak-list {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.peak-item {
+  margin-bottom: 12px;
+}
+
+.peak-item:last-child {
+  margin-bottom: 0;
+}
+
+.peak-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.peak-bar {
+  background: #E0E0E0;
+  border-radius: 4px;
+  height: 8px;
+  overflow: hidden;
+}
+
+.peak-fill {
+  background: #FF6B35;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.peak-percent {
+  text-align: right;
+  font-size: 14px;
+  color: #FF6B35;
+  margin-top: 4px;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "shrimp-business",
+  "version": "1.0.0",
+  "description": "虾店通 - 中小商家数字化工具",
+  "scripts": {
+    "dev": "echo '请使用微信开发者工具打开项目'",
+    "build": "echo '请在微信开发者工具中点击上传'"
+  },
+  "keywords": ["miniprogram", "wechat", "business"],
+  "author": "虾兵战队",
+  "license": "MIT"
+}

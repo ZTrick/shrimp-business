@@ -1,0 +1,87 @@
+<!-- pages/index/index.wxml -->
+<view class="page">
+  <!-- 顶部导航 -->
+  <view class="header" style="padding-top: {{statusBarHeight + 12}}px;">
+    <view class="logo">🦐 虾店通</view>
+    <view class="shop-name" bindtap="goToSettings">王记炒粉店 ⚙️</view>
+  </view>
+
+  <!-- 占位 -->
+  <view style="height: {{statusBarHeight + 56}}px;"></view>
+
+  <!-- 主内容 -->
+  <view class="container">
+    <!-- 数据卡片 -->
+    <view class="stats-row">
+      <view class="stat-card">
+        <view class="stat-icon">💰</view>
+        <view class="stat-label">今日营业额</view>
+        <view class="stat-value">¥1,280</view>
+        <view class="stat-trend up">↑ 12%</view>
+      </view>
+      <view class="stat-card">
+        <view class="stat-icon">👥</view>
+        <view class="stat-label">今日客流</view>
+        <view class="stat-value">32人</view>
+        <view class="stat-trend up">↑ 8%</view>
+      </view>
+    </view>
+
+    <!-- 待办提醒 -->
+    <view class="section">
+      <view class="section-header">
+        <view class="section-title">🔔 待办提醒</view>
+        <view class="section-more" bindtap="goToReminders">查看全部 →</view>
+      </view>
+      <view class="card-list">
+        <view class="card-item" wx:for="{{reminders}}" wx:key="id" bindtap="onReminderTap" data-item="{{item}}">
+          <view class="card-avatar">{{item.icon}}</view>
+          <view class="card-content">
+            <view class="card-title">{{item.title}}</view>
+            <view class="card-desc">{{item.desc}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- AI经营建议 -->
+    <view class="section">
+      <view class="section-header">
+        <view class="section-title">💡 今日经营建议</view>
+      </view>
+      <view class="ai-card">
+        <view class="ai-text">今天周三，客流通常较少。建议：</view>
+        <view class="ai-list">
+          <view class="ai-item">• 推出"周三特惠"活动</view>
+          <view class="ai-item">• 给沉睡客户发优惠券唤醒</view>
+        </view>
+        <button class="btn-primary" bindtap="generateMarketing">生成营销文案</button>
+      </view>
+    </view>
+
+    <!-- 快捷操作 -->
+    <view class="section">
+      <view class="section-header">
+        <view class="section-title">⚡ 快捷操作</view>
+      </view>
+      <view class="quick-actions">
+        <view class="quick-item" bindtap="goToAddMember">
+          <view class="quick-icon">👤</view>
+          <view class="quick-label">新增会员</view>
+        </view>
+        <view class="quick-item" bindtap="goToRecordConsume">
+          <view class="quick-icon">💰</view>
+          <view class="quick-label">记录消费</view>
+        </view>
+        <view class="quick-item" bindtap="goToAppointment">
+          <view class="quick-icon">📅</view>
+          <view class="quick-label">新建预约</view>
+        </view>
+        <view class="quick-item" bindtap="goToMarketing">
+          <view class="quick-icon">📢</view>
+          <view class="quick-label">发消息</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
